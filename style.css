@@ -169,3 +169,63 @@ img {
     transition: none;
   }
 }
+
+/* Tablet (≤1024px) */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .card--wide,
+  .card--tall,
+  .card--square {
+    grid-column: span 1;
+  }
+
+  .card--tall .card__image {
+    min-height: 320px;
+  }
+
+  .card--square .card__image {
+    aspect-ratio: 4/3;
+  }
+}
+
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    padding: 0;
+  }
+
+  .card--wide,
+  .card--tall,
+  .card--square {
+    grid-column: span 1;
+  }
+
+  .card__image {
+    min-height: 240px;
+  }
+
+  .card--tall .card__image {
+    min-height: 320px;
+  }
+
+  .card--square .card__image {
+    aspect-ratio: 4/3;
+  }
+
+  .header {
+    padding: 32px 24px 40px;
+  }
+
+  .card__overlay {
+    padding: 20px;
+  }
+
+  .footer {
+    gap: 20px;
+    padding: 32px 24px 40px;
+  }
+}
